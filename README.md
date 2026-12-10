@@ -38,11 +38,11 @@ Annealing halves mask roughness, which makes the masks less sensitive to misalig
 
 The misalignments are drawn at random without a fixed seed, so each run gives different numbers.
 
-![Loss against optimisation step, log scale](figures/loss_curve.png)
+![Loss against optimisation step, log scale](loss_curve.png)
 
-![Estimated lateral y-offsets converging to their ground-truth values](figures/convergence_delta_y.png)
+![Estimated lateral y-offsets converging to their ground-truth values](convergence_delta_y.png)
 
-![Simulated output without misalignment, with the estimated misalignment, and the "real" (ground-truth) output](figures/output_comparison.png)
+![Simulated output without misalignment, with the estimated misalignment, and the "real" (ground-truth) output](output_comparison.png)
 
 ## Method
 
