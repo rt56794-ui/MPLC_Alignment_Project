@@ -91,9 +91,9 @@ Run the cells in order:
 
 | Cell | What it does | Runs on |
 | --- | --- | --- |
-| 1 | Forward model and field plots | GPU |
-| 2 | Misalignment fitting | GPU |
-| 3 | Convergence plots | — |
+| 1 | Forward model and field plots | GPU (If available) |
+| 2 | Misalignment fitting | GPU (If available) |
+| 3 | Convergence plots | CPU (Matplotlib) |
 | 4 | Phase-mask design | CPU (NumPy) |
 | 5 | Validation | CPU (NumPy) |
 | 6 | Smoothing-algorithm comparison | CPU (NumPy) |
