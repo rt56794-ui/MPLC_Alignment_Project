@@ -26,7 +26,7 @@ This notebook:
 
 - The loss fell from 0.94 to about 9 × 10⁻⁴ over 1,000 steps.
 - Phase-mask design for a perfectly aligned system reached a Pearson correlation of 0.977 with the target image.
-- Applying the estimated correction raised the output-image Pearson correlation from **[0.345] to [0.958]** in the validation run.
+- Applying the estimated correction raised the output-image Pearson correlation from 0.345 to 0.958 in the validation run.
 
 | Phase-mask algorithm (300 iterations) | Pearson correlation | Phase roughness (rad) |
 | --- | --- | --- |
@@ -54,7 +54,7 @@ The misalignments are drawn at random without a fixed seed, so each run gives di
 | Grid | 200 × 200 pixels, 10.8 µm pitch |
 | Plane spacings | 30, 30, 30 mm; camera 120 mm after the last mask |
 | Input beam waist | 300 µm (Hermite–Gaussian modes supported; HG₀₀, a plain Gaussian, by default) |
-| Batch | 42 MPLCs with the same misalignment but different phase-mask settings |
+| Batch | 42 MPLCs with the same misalignments but different phase-mask settings |
 
 **Ground-truth misalignments** are drawn uniformly at random:
 
